@@ -1,1 +1,1 @@
-Welcome to the thebitcoinschool.github.io WhitePaper!
+Welcome to the thebitcoinschool WhitePaper!
